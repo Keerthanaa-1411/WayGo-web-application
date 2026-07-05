@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WayGo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🚍 WayGo</h1>
+            <p>Travel Smarter EveryDay</p>
+        </header>
+
+        <section class="search-card">
+
+    <!-- <div class="top-row"> -->
+
+    <div class="input-group">
+        <input
+        type="text"
+        id="source"
+        placeholder="📍 Enter Source">
+
+        <div id="sourceNearby"
+        class="nearby-container"></div>
+    </div>
+
+    <button id="currentLocationBtn">
+        📍 Use Current Location
+    </button>
+
+    <div class="input-group">
+        <input
+        type="text"
+        id="destination"
+        placeholder="🎯 Enter Destination">
+
+        <div id="destinationNearby"
+        class="nearby-container"></div>
+    </div>
+
+
+<!-- </div> -->
+
+<!-- <div class="bottom-row"> -->
+
+    
+
+    <button id="routeBtn">
+        Find Route
+    </button>
+
+<!-- </div> -->
+        </section>
+
+        <section class="dashboard">
+
+    <div class="card">
+        <h3>📏 Distance</h3>
+        <p id="distance">--</p>
+    </div>
+
+    <div class="card">
+        <h3>🌦 DestinationWeather</h3>
+        <p id="weather">--</p>
+    </div>
+    <div class="card">
+    <h3>⭐ Best Option</h3>
+    <p id="recommendation">--</p>
+</div>
+
+</section>
+
+        <div class="transport-section">
+        <h2>Transport Recommendations</h2>
+
+        <div id="journeyOptions" class="journey-options"></div>
+
+        <div id="bestOption" class="best-option" aria-live="polite"></div>
+
+    </div>
+
+        <section class="map-section">
+            <h2>🗺 Route Map</h2>
+            <div id="map"></div>
+        </section>
+
+    </div>
+
+    <script src="js/map.js"></script>
+    <script src="js/route.js"></script>
+    <script src="js/weather.js"></script>
+    <script src="js/fare.js"></script>
+    <script src="js/nearby.js"></script>
+    <script src="js/favorites.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
